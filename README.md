@@ -1,6 +1,42 @@
 # Portifolio
-My name is Fernando Maciel, and this is my first portfolio. I am currently working as a Quality Analyst at the Fábrica de Tecnologias Touring (FTT), part of the Universidade Evangélica de Goiás.
 
-Sobre mim: Sou o Fernando Maciel, tenho 25 anos. Sou formado em administração e estou no momento cursando Engenharia de Software. Tenho experiência atuando na área de administração voltada para gestão estratégica de pessoas, onde estagiei na Faculdade FAMA e posteriormente atuei como autônomo prestando consultorias para o setor de recursos humanos. Atualmente estou exercendo a função de Quality Analyst na Fábrica de Tecnologias Turing(FTT) da UniEvangélica.
+**My name is Fernando Maciel, and this is my first portfolio. I am currently working as a Quality Analyst at the Fábrica de Tecnologias Touring (FTT), part of the Universidade Evangélica de Goiás.**
 
-Habilidades: Possuo conhecimento e habilidades em tecnologias como Trello e Notion, onde utilizo o Trello para organizar meus roteiros de testes definindo funções que devo testar, em teste e testadas. Em estudos pessoais já utilizei os frameworks testlink e mantis onde fiz roteiros de erros a serem corrigidos pelos desenvolvedores, no caso do estudo pessoal foi utilizado o projeto integrador(PI) AutoFly. Além destas habilidades mencionadas possuo conhecimento básico relacionado a lógica de programação e algoritimos, além de conhecimentos basicos relacionados a linguagem Java indo até a programação orientada a objetos. Para além das habilidades relacionadas ao curso de Engenharia de Software, possuo Ingles nível B1.
+Sou o Fernando, tenho 25 anos e estou em transição de carreira, unindo minha experiência em gestão e processos com a paixão por tecnologia. Meu objetivo é garantir a excelência e a qualidade em produtos de software, utilizando uma abordagem metódica e focada no usuário.
+
+🎓 **Formação Acadêmica**
+
+Engenharia de Software (Cursando)
+
+Bacharelado em Administração (Concluído)
+
+💼 **Experiência Profissional**
+
+Consultor Autônomo | Setor de Recursos Humanos
+
+Atuação em consultorias focadas em gestão estratégica de pessoas para empresas.
+
+Estágio em Gestão Estratégica de Pessoas | Faculdade FAMA
+
+Apoio aos processos de RH e gestão de pessoas da instituição.
+
+🛠️**Habilidades e Competências**
+
+Gestão de Qualidade (QA) e Ferramentas
+
+Trello: Organização de roteiros de testes e gestão de tarefas em formato Kanban (ex: Backlog de Testes, Em Teste, Testado).
+
+Notion: Organização de documentação de projetos e bases de conhecimento.
+
+TestLink: Experiência em estudos na criação e gerenciamento de casos de teste (test cases) e planos de teste.
+
+Mantis (Bug Tracker): Experiência em estudos na criação e acompanhamento de relatórios de erros (bugs) para correção pelos desenvolvedores.
+
+Conhecimentos Técnicos
+
+Lógica de Programação e Algoritmos: Conhecimento básico.
+
+Java: Conhecimento básico, abrangendo conceitos de Programação Orientada a Objetos (POO).
+
+Idiomas
+Inglês: Nível B1 (Intermediário).
