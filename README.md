@@ -1,2 +1,6 @@
-# Portif-lio
+# Portifolio
 My name is Fernando Maciel, and this is my first portfolio. I am currently working as a Quality Analyst at the Fábrica de Tecnologias Touring (FTT), part of the Universidade Evangélica de Goiás.
+
+Sobre mim: Sou o Fernando Maciel, tenho 25 anos. Sou formado em administração e estou no momento cursando Engenharia de Software. Tenho experiência atuando na área de administração voltada para gestão estratégica de pessoas, onde estagiei na Faculdade FAMA e posteriormente atuei como autônomo prestando consultorias para o setor de recursos humanos. Atualmente estou exercendo a função de Quality Analyst na Fábrica de Tecnologias Turing(FTT) da UniEvangélica.
+
+Habilidades: Possuo conhecimento e habilidades em tecnologias como Trello e Notion, onde utilizo o Trello para organizar meus roteiros de testes definindo funções que devo testar, em teste e testadas. Em estudos pessoais já utilizei os frameworks testlink e mantis onde fiz roteiros de erros a serem corrigidos pelos desenvolvedores, no caso do estudo pessoal foi utilizado o projeto integrador(PI) AutoFly. Além destas habilidades mencionadas possuo conhecimento básico relacionado a lógica de programação e algoritimos, além de conhecimentos basicos relacionados a linguagem Java indo até a programação orientada a objetos. Para além das habilidades relacionadas ao curso de Engenharia de Software, possuo Ingles nível B1.
