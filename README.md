@@ -20,7 +20,13 @@ Estágio em Gestão Estratégica de Pessoas | Faculdade FAMA
 
 Apoio aos processos de RH e gestão de pessoas da instituição.
 
+Desenvolvedor Autônomo | Empresa anônima de marketing
+
+Desenvolvimento de aplicativos, manutenção de banco de dados e automações relacionadas a whatsapp.
+
 🛠️**Habilidades e Competências**
+
+Desenvolvimento backend e banco de dados e ferramentas
 
 Gestão de Qualidade (QA) e Ferramentas
 
@@ -34,9 +40,14 @@ Mantis (Bug Tracker): Experiência em estudos na criação e acompanhamento de r
 
 Conhecimentos Técnicos
 
-Lógica de Programação e Algoritmos: Conhecimento básico.
+Lógica de Programação e Algoritmos: Conhecimento médio.
 
-Java: Conhecimento básico, abrangendo conceitos de Programação Orientada a Objetos (POO).
+Manutenção em banco de dados: Conhecimento médio.
+
+Java: Conhecimento médio, abrangendo conceitos de Programação Orientada a Objetos (POO) e utilização de SpringBoot.
+
+Programação nocode/vibecode: Utilização do N8N para automações simples e de baixa escalabilidade.
 
 Idiomas
+
 Inglês: Nível B1 (Intermediário).
